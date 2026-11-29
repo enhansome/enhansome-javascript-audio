@@ -62,7 +62,7 @@
             "open_issues": 419,
             "owner": "goldfire",
             "repo": "howler.js",
-            "stars": 25469,
+            "stars": 25472,
             "topics": [
               "audio",
               "audio-library",
@@ -1218,7 +1218,7 @@
             "open_issues": 53,
             "owner": "Tonejs",
             "repo": "Tone.js",
-            "stars": 14972,
+            "stars": 14985,
             "topics": [
               "javascript",
               "music",
@@ -1669,7 +1669,7 @@
                 "open_issues": 9,
                 "owner": "sebpiq",
                 "repo": "WebPd",
-                "stars": 1007,
+                "stars": 1008,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -1810,8 +1810,8 @@
                 "id": 8150190,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:21:35Z",
-                "open_issues": 131,
+                "last_commit": "2026-11-29T00:12:20Z",
+                "open_issues": 135,
                 "owner": "naomiaro",
                 "repo": "waveform-playlist",
                 "stars": 1699,
@@ -2568,11 +2568,11 @@
                 "id": 643635315,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T17:23:17Z",
+                "last_commit": "2026-11-28T23:58:42Z",
                 "open_issues": 2,
                 "owner": "spessasus",
                 "repo": "SpessaSynth",
-                "stars": 436,
+                "stars": 437,
                 "topics": [
                   "dls",
                   "midi",
@@ -3352,7 +3352,7 @@
             "id": 196362588,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T12:51:38Z",
+            "last_commit": "2026-11-29T15:07:51Z",
             "open_issues": 1,
             "owner": "zrythm",
             "repo": "zrythm",
@@ -3602,7 +3602,7 @@
                 "open_issues": 11,
                 "owner": "katspaugh",
                 "repo": "wavesurfer.js",
-                "stars": 10485,
+                "stars": 10486,
                 "topics": [
                   "audio",
                   "javascript",
@@ -4168,7 +4168,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:24:14.618Z",
+    "last_updated": "2026-11-29T21:28:18.324Z",
     "original_repository_info": {
       "archived": false,
       "description": "JavaScript tools, libraries and components for creating/managing audio, sounds and music",
