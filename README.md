@@ -6,7 +6,7 @@ JavaScript tools, libraries, and components for creating/managing audio, sounds,
 
 ### Music theory
 
-* [Let's learn about waveforms](https://pudding.cool/2018/02/waveforms/) - really nice interactives to teach waveforms by Pudding.cool [source code](https://github.com/joshwcomeau/waveforms) ⭐ 1,482 | 🐛 4 | 🌐 JavaScript | 📅 2018-02-21
+* [Let's learn about waveforms](https://pudding.cool/2018/02/waveforms/) - really nice interactives to teach waveforms by Pudding.cool [source code](https://github.com/joshwcomeau/waveforms) ⭐ 1,485 | 🐛 4 | 🌐 JavaScript | 📅 2018-02-21
 * [The Physics of Music](https://pages.mtu.edu/~suits/Physicsofmusic.html) by Michigen Tech
 * [JS Dynamic Audio Synth Tutorial](https://keithwhor.com/music/) - make a [synth piano keyboard](https://mrcoles.com/piano/) from scratch, covers lots of theory
 * [Principles of Sound Synthesis](http://www.acoustics.salford.ac.uk/acoustics_info/sound_synthesis/) - or, why synths can't do guitars
@@ -52,9 +52,9 @@ JavaScript tools, libraries, and components for creating/managing audio, sounds,
 
 ## Libraries: Web Audio API
 
-* [howler.js](https://github.com/goldfire/howler.js) ⭐ 25,480 | 🐛 419 | 🌐 JavaScript | 📅 2025-11-23 - cross-browser audio library, 7kb, with multi-track, caching, falls back to HTML5 audio
+* [howler.js](https://github.com/goldfire/howler.js) ⭐ 25,540 | 🐛 427 | 🌐 JavaScript | 📅 2025-11-23 - cross-browser audio library, 7kb, with multi-track, caching, falls back to HTML5 audio
 
-* [kittykatattack/sound.js](https://github.com/kittykatattack/sound.js) ⭐ 317 | 🐛 17 | 🌐 JavaScript | 📅 2024-04-25 - micro library to load, generate and play sounds
+* [kittykatattack/sound.js](https://github.com/kittykatattack/sound.js) ⭐ 316 | 🐛 17 | 🌐 JavaScript | 📅 2024-04-25 - micro library to load, generate and play sounds
 
 * [webaudio-peaks](https://github.com/naomiaro/webaudio-peaks) ⭐ 57 | 🐛 5 | 🌐 JavaScript | 📅 2023-01-07 - small library to get peaks from audio
 
@@ -73,14 +73,14 @@ JavaScript tools, libraries, and components for creating/managing audio, sounds,
 
 These can play MIDI files and handle MIDI input/output messages from MIDI instruments, among other functions.
 
-* [mudcube/MIDI.js](https://github.com/mudcube/MIDI.js) ⭐ 3,926 | 🐛 141 | 🌐 JavaScript | 📅 2024-06-16 - can play MIDI files using the given soundFonts
-  * [midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts) ⭐ 797 | 🐛 5 | 📅 2022-03-09 - pre-rendered, MIDI soundfonts for use with MIDI.js
-* [grimmdude/MidiWriterJS](https://github.com/grimmdude/MidiWriterJS) ⭐ 610 | 🐛 10 | 🌐 JavaScript | 📅 2026-06-16 - an API for programmatically generating multi-track MIDI files and JSON objects
-* [jazz-soft/JZZ](https://github.com/jazz-soft/JZZ) ⭐ 597 | 🐛 19 | 🌐 JavaScript | 📅 2026-02-01 - MIDI library for Node and Browsers
-* [grimmdude/MidiPlayerJS](https://github.com/grimmdude/MidiPlayerJS) ⭐ 399 | 🐛 8 | 🌐 JavaScript | 📅 2026-06-22 - multi-track MIDI player/parser
-* [colxi/MidiParser](https://github.com/colxi/midi-parser-js) ⭐ 247 | 🐛 13 | 🌐 JavaScript | 📅 2023-08-12 - a binary MIDI file reader for browser/Node, converts a MIDI binary file to a JSON object
+* [mudcube/MIDI.js](https://github.com/mudcube/MIDI.js) ⭐ 3,928 | 🐛 141 | 🌐 JavaScript | 📅 2024-06-16 - can play MIDI files using the given soundFonts
+  * [midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts) ⭐ 799 | 🐛 5 | 📅 2022-03-09 - pre-rendered, MIDI soundfonts for use with MIDI.js
+* [grimmdude/MidiWriterJS](https://github.com/grimmdude/MidiWriterJS) ⭐ 610 | 🐛 11 | 🌐 JavaScript | 📅 2026-06-16 - an API for programmatically generating multi-track MIDI files and JSON objects
+* [jazz-soft/JZZ](https://github.com/jazz-soft/JZZ) ⭐ 599 | 🐛 20 | 🌐 JavaScript | 📅 2026-02-01 - MIDI library for Node and Browsers
+* [grimmdude/MidiPlayerJS](https://github.com/grimmdude/MidiPlayerJS) ⭐ 402 | 🐛 8 | 🌐 JavaScript | 📅 2026-06-22 - multi-track MIDI player/parser
+* [colxi/MidiParser](https://github.com/colxi/midi-parser-js) ⭐ 248 | 🐛 13 | 🌐 JavaScript | 📅 2023-08-12 - a binary MIDI file reader for browser/Node, converts a MIDI binary file to a JSON object
 * [dingram/jsmidgen](https://github.com/dingram/jsmidgen) ⭐ 238 | 🐛 22 | 🌐 JavaScript | 📅 2025-11-16 - generate MIDI files from javascript
-* [node-easymidi](https://github.com/dinchak/node-easymidi) ⭐ 196 | 🐛 4 | 🌐 JavaScript | 📅 2026-03-05 - a wrapper around [node-midi](https://github.com/justinlatimer/node-midi) ⭐ 761 | 🐛 28 | 🌐 JavaScript | 📅 2022-12-12 to make things easier
+* [node-easymidi](https://github.com/dinchak/node-easymidi) ⭐ 197 | 🐛 4 | 🌐 JavaScript | 📅 2026-03-05 - a wrapper around [node-midi](https://github.com/justinlatimer/node-midi) ⭐ 760 | 🐛 28 | 🌐 JavaScript | 📅 2022-12-12 to make things easier
 * [jazz-soft/web-midi](https://github.com/jazz-soft/web-midi) ⭐ 35 | 🐛 3 | 🌐 JavaScript | 📅 2025-04-26 - WebMIDI API for browsers only
 * [jazz-midi-electron](https://github.com/jazz-soft/jazz-midi-electron) ⭐ 29 | 🐛 0 | 🌐 JavaScript | 📅 2025-04-05 - WebMIDI API for Electron
 * [igorski/zMIDI](https://github.com/igorski/zMIDI) ⭐ 19 | 🐛 2 | 🌐 JavaScript | 📅 2026-02-07 - small MIDI library, an easy interface to working with Web MIDI
@@ -88,15 +88,15 @@ These can play MIDI files and handle MIDI input/output messages from MIDI instru
 
 These are tools for managing MIDI instruments (hardware instruments/devices):
 
-* [webmidi](https://github.com/djipco/webmidi) ⭐ 1,723 | 🐛 5 | 🌐 JavaScript | 📅 2026-12-02 - control MIDI instruments/messages with ease
+* [webmidi](https://github.com/djipco/webmidi) ⭐ 1,725 | 🐛 7 | 🌐 JavaScript | 📅 2026-12-31 - control MIDI instruments/messages with ease
 * [Midi-Connector](https://github.com/nuc/Midi-Connector) ⚠️ Archived - for connecting your MIDI device to `aconnect` (one of the ALSA tools)
 * [jazz-soft/JZZ-midi-Gear](https://github.com/jazz-soft/JZZ-midi-Gear) ⭐ 21 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-23 - get info about your MIDI device
-* [AndrejHronco/midi-ports](https://github.com/AndrejHronco/midi-ports) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-14 - small library to manage attached MIDI ports and devices
+* [AndrejHronco/midi-ports](https://github.com/AndrejHronco/midi-ports) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-13 - small library to manage attached MIDI ports and devices
 * [tween-midi-editor](https://github.com/tuomashatakka/tween-midi-editor) ⭐ 11 | 🐛 11 | 🌐 TypeScript | 📅 2026-07-27 - MIDI tween editor
 
 ## Developer tools
 
-* [google/audion](https://github.com/google/audion) ⭐ 395 | 🐛 25 | 🌐 TypeScript | 📅 2026-06-24 - adds a new tab to Chrome DevTools with a node editor to view your AudioNodes
+* [google/audion](https://github.com/google/audion) ⭐ 396 | 🐛 25 | 🌐 TypeScript | 📅 2026-06-24 - adds a new tab to Chrome DevTools with a node editor to view your AudioNodes
 * [Audio Browser Lab](https://github.com/aribradshaw/audio-browser-lab) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-20 - reproduce and diagnose browser audio playback, seeking, codec, and lifecycle bugs with shareable evidence
 * [Pure Data](https://puredata.info/) - develop your own synths and patches
 
@@ -118,11 +118,11 @@ Sounds that can be downloaded and used in your JS applications:
 
 Instruments and sounds you can attach to MIDI notes (using the Web MIDI API):
 
-* [surikov/webaudiofont](https://github.com/surikov/webaudiofont) ⭐ 990 | 🐛 3 | 🌐 HTML | 📅 2026-09-04 - use a full GM set of musical instruments to play MIDI and single sounds or effects
-* [midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts) ⭐ 797 | 🐛 5 | 📅 2022-03-09 - pre-rendered, MIDI soundfonts for use with MIDI.js
+* [surikov/webaudiofont](https://github.com/surikov/webaudiofont) ⭐ 994 | 🐛 3 | 🌐 HTML | 📅 2026-09-04 - use a full GM set of musical instruments to play MIDI and single sounds or effects
+* [midi-js-soundfonts](https://github.com/gleitz/midi-js-soundfonts) ⭐ 799 | 🐛 5 | 📅 2022-03-09 - pre-rendered, MIDI soundfonts for use with MIDI.js
 * [soundfont-player](https://github.com/danigb/soundfont-player) ⚠️ Archived - nice little library for loading and playing sound fonts
-* [colinbdclark/sf2-parser](https://github.com/colinbdclark/sf2-parser) ⭐ 58 | 🐛 0 | 🌐 JavaScript | 📅 2018-05-14 - a SoundFont 2 parser, extracted from [sf2synth.js](https://github.com/gree/sf2synth.js) ⭐ 54 | 🐛 5 | 🌐 JavaScript | 📅 2020-12-28
-* [PatrickWolleb/SoundFontJS](https://github.com/PatrickWolleb/SoundFontJS) ⭐ 39 | 🐛 3 | 🌐 JavaScript | 📅 2025-08-13 - Node JS CLI for creating MIDI.js-ready sound fonts
+* [colinbdclark/sf2-parser](https://github.com/colinbdclark/sf2-parser) ⭐ 59 | 🐛 0 | 🌐 JavaScript | 📅 2018-05-14 - a SoundFont 2 parser, extracted from [sf2synth.js](https://github.com/gree/sf2synth.js) ⭐ 55 | 🐛 5 | 🌐 JavaScript | 📅 2020-12-28
+* [PatrickWolleb/SoundFontJS](https://github.com/PatrickWolleb/SoundFontJS) ⭐ 40 | 🐛 3 | 🌐 JavaScript | 📅 2025-08-13 - Node JS CLI for creating MIDI.js-ready sound fonts
 * [skratchdot/soundfont2mp3](https://github.com/skratchdot/soundfont2mp3) ⭐ 14 | 🐛 2 | 🌐 JavaScript | 📅 2018-12-05 - a command line tool for extracting single note mp3s from soundfont files
 * [midijssf-from-sf2-pmb](https://github.com/mk-pmb/midijssf-from-sf2-pmb) ⭐ 6 | 🐛 2 | 🌐 JavaScript | 📅 2017-09-25 - utilities for converting soundfonts to MIDI.js format
 * [letoribo/percussion-soundfonts](https://github.com/letoribo/percussion-soundfonts) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2015-11-18 - soundfonts for JZZ.synth.MIDI.js
@@ -142,17 +142,17 @@ High-quality recordings of instruments, nicely organised into separate files, in
 
 Programmatically create notes, chords, intervals, effects, etc:
 
-* [Tone.js](https://github.com/Tonejs/Tone.js) ⭐ 15,010 | 🐛 55 | 🌐 TypeScript | 📅 2026-12-02 - A Web Audio framework for making interactive music in the browser
-* [teoria](https://github.com/saebekassebil/teoria) ⭐ 1,377 | 🐛 25 | 🌐 JavaScript | 📅 2019-12-01 - create notes, chords, scales, intervals.. get notes from intervals, and more..
-* [beep.js](https://github.com/stewdio/beep.js) ⭐ 1,371 | 🐛 3 | 🌐 JavaScript | 📅 2015-05-10 - a JavaScript toolkit for building browser-based synthesizers
+* [Tone.js](https://github.com/Tonejs/Tone.js) ⭐ 15,241 | 🐛 52 | 🌐 TypeScript | 📅 2026-12-31 - A Web Audio framework for making interactive music in the browser
+* [teoria](https://github.com/saebekassebil/teoria) ⭐ 1,378 | 🐛 25 | 🌐 JavaScript | 📅 2019-12-01 - create notes, chords, scales, intervals.. get notes from intervals, and more..
+* [beep.js](https://github.com/stewdio/beep.js) ⭐ 1,372 | 🐛 3 | 🌐 JavaScript | 📅 2015-05-10 - a JavaScript toolkit for building browser-based synthesizers
 * [timbre.js](https://github.com/mohayonao/timbre.js/) ⚠️ Archived - JavaScript library for objective sound programming (archived)
-* [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) ⭐ 555 | 🐛 7 | 🌐 JavaScript | 📅 2023-06-01 - instrument presets for Tone.js
-* [octavian](https://github.com/stevekinney/octavian) ⭐ 183 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-16 - utilities for reasoning about musical notes, frequencies, and intervals
+* [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) ⭐ 562 | 🐛 7 | 🌐 JavaScript | 📅 2023-06-01 - instrument presets for Tone.js
+* [octavian](https://github.com/stevekinney/octavian) ⭐ 184 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-31 - utilities for reasoning about musical notes, frequencies, and intervals
 * [simpleTones](https://github.com/escottalexander/simpleTones.js) ⭐ 89 | 🐛 4 | 🌐 JavaScript | 📅 2022-12-07 - create tones of a specific note - add sawtooth, sine, triangle, etc, to modify
 * [scribbletune](https://scribbletune.com/) - generate chord progressions, scales, beats, save as MIDI clips, with [a teacher app](https://github.com/scribbletune/johann) ⭐ 62 | 🐛 30 | 🌐 TypeScript | 📅 2026-04-28 and [sampler](https://github.com/scribbletune/sampler) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2019-12-08
 * [note-parser](https://github.com/danigb/note-parser) ⭐ 55 | 🐛 1 | 🌐 JavaScript | 📅 2017-04-04 - Given a string, obtain a hash with note properties (including midi number and frequency)
 * [btwael/zazate.js](https://github.com/btwael/zazate.js) ⭐ 48 | 🐛 1 | 🌐 JavaScript | 📅 2019-05-07 - make notes, tones, scales, chords, harmonies.. loads of functions
-* [midiflip](https://github.com/1j01/midiflip) ⭐ 43 | 🐛 0 | 🌐 JavaScript | 📅 2022-07-26 - transpose, flip, reverse notes, etc
+* [midiflip](https://github.com/1j01/midiflip) ⭐ 44 | 🐛 0 | 🌐 JavaScript | 📅 2022-07-26 - transpose, flip, reverse notes, etc
 * [Flocking](https://github.com/colinbdclark/Flocking) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - declaratively create sounds, synths, effects, etc, as JSON objects, supports mouse/trackpad
 * Also see [LFOs](#LFOs) and [Synths](#Synths) sections.
 
@@ -160,7 +160,7 @@ Programmatically create notes, chords, intervals, effects, etc:
 
 These produce sounds which oscillate between two values on a low frequency, following a given waveform. LFOs are usually used to create effects like pitch wobble, tremolo, and wah-wah-wah stuff. These effects are then applied to notes, synths, or instruments.
 
-* [scijs/periodic-function](https://github.com/scijs/periodic-function) ⭐ 58 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-11 - oscillator modifiers (sawtooth, square, sine, pulse, step, interpolate, etc) as JS functions, normalized 0..1
+* [scijs/periodic-function](https://github.com/scijs/periodic-function) ⭐ 59 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-11 - oscillator modifiers (sawtooth, square, sine, pulse, step, interpolate, etc) as JS functions, normalized 0..1
 * [mohayonao/wave-tables](https://github.com/mohayonao/wave-tables) ⚠️ Archived - JSON files defining various sounds/instruments as wave tables
 * [audiojs/audio-oscillator](https://github.com/audiojs/audio-oscillator) ⚠️ Archived - Generate periodic oscillation into an array/audiobuffer using a simple API
 * [TheTeapot418/LFO.js](https://github.com/TheTeapot418/LFO.js) ⭐ 6 | 🐛 1 | 🌐 JavaScript | 📅 2017-08-05 - a simple LFO in JavaScript, includes presets: sine, triangle, square, sawtooth, noise
@@ -169,15 +169,15 @@ These produce sounds which oscillate between two values on a low frequency, foll
 
 ### Pure Data (PD) patches
 
-* [sebpiq/WebPd](https://github.com/sebpiq/WebPd) ⭐ 1,009 | 🐛 9 | 🌐 TypeScript | 📅 2026-07-02 - use your [Pure Data](https://puredata.info/) [patches](https://puredata.info/community/member-downloads/patches) in Javascript
+* [sebpiq/WebPd](https://github.com/sebpiq/WebPd) ⭐ 1,010 | 🐛 9 | 🌐 TypeScript | 📅 2026-07-02 - use your [Pure Data](https://puredata.info/) [patches](https://puredata.info/community/member-downloads/patches) in Javascript
 
 ## Sound editing
 
 ### Sound effects/processing
 
-* [wad](https://github.com/rserota/wad) ⭐ 1,985 | 🐛 3 | 🌐 JavaScript | 📅 2025-11-06 - advanced processing/manipulating of sound files
+* [wad](https://github.com/rserota/wad) ⭐ 1,986 | 🐛 3 | 🌐 JavaScript | 📅 2025-11-06 - advanced processing/manipulating of sound files
 * [tuna](https://github.com/Theodeus/tuna) ⭐ 1,834 | 🐛 4 | 🌐 JavaScript | 📅 2026-04-06 - an audio effects library for the Web Audio API
-* [alemangui/pizzicato](https://github.com/alemangui/pizzicato) ⭐ 1,709 | 🐛 78 | 🌐 JavaScript | 📅 2025-07-09 - excellent sound shaping effects, [nice demos](https://alemangui.github.io/pizzicato/) showing guitar sounds
+* [alemangui/pizzicato](https://github.com/alemangui/pizzicato) ⭐ 1,709 | 🐛 79 | 🌐 JavaScript | 📅 2025-07-09 - excellent sound shaping effects, [nice demos](https://alemangui.github.io/pizzicato/) showing guitar sounds
 * [scriptify/Chnl](https://github.com/scriptify/Chnl) ⭐ 41 | 🐛 0 | 🌐 JavaScript | 📅 2017-03-26 - makes it easy to attach lots of effects to a single AudioNode of any kind
 * [QuietTake Noise Remover (web app)](https://noiseremover.site/) - browser-local speech noise suppression with RNNoise WebAssembly, strength controls, original/cleaned playback and WAV export; free without an account or audio upload, with limits of 50 MB and five minutes.
 
@@ -185,7 +185,7 @@ These produce sounds which oscillate between two values on a low frequency, foll
 
 Samplers make it easy to import, chop up, and extract parts of an audio file (usually WAV or MP3).
 
-* [waveform-playlist](https://github.com/naomiaro/waveform-playlist) ⭐ 1,700 | 🐛 142 | 🌐 TypeScript | 📅 2026-12-02 - very nice multi-track WAV editor, similar to Audacity :)
+* [waveform-playlist](https://github.com/naomiaro/waveform-playlist) ⭐ 1,714 | 🐛 95 | 🌐 TypeScript | 📅 2027-01-01 - very nice multi-track WAV editor, similar to Audacity :)
 * [hya-wave](https://wav.hya.io/#/fx) - nice online WAV editor
 
 ### ADSR envelopes
@@ -199,14 +199,14 @@ Modify a sound with more/less attack, delay, sustain, release, etc.
 
 ### Sound equalizers
 
-* [GraphicalFilterEditor](https://github.com/carlosrafaelgn/GraphicalFilterEditor) ⭐ 50 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-28 - very powerful sound shaping :)
+* [GraphicalFilterEditor](https://github.com/carlosrafaelgn/GraphicalFilterEditor) ⭐ 49 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-28 - very powerful sound shaping :)
 * [eAudio](https://github.com/DIDAVA/eAudio) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2020-04-27 - the "Extended HTML Audio Object" - adds an equalizer
 
 ### Vocoders
 
 For editing and adding effects to vocals.
 
-* [cwilso/vocoder](https://github.com/cwilso/vocoder) ⭐ 363 | 🐛 15 | 🌐 JavaScript | 📅 2022-09-21 - a 28-band vocoder - a "robotic voice" processor
+* [cwilso/vocoder](https://github.com/cwilso/vocoder) ⭐ 365 | 🐛 15 | 🌐 JavaScript | 📅 2022-09-21 - a 28-band vocoder - a "robotic voice" processor
 
 ## MIDI instruments
 
@@ -214,7 +214,7 @@ Frontends and UIs to load & play your sounds.
 
 ### Drum pads / MPC / MPD
 
-* [cwilso/MIDIDrums](https://github.com/cwilso/MIDIDrums) ⭐ 359 | 🐛 7 | 🌐 JavaScript | 📅 2018-01-14 - MIDI version of Shiny Drum Machine
+* [cwilso/MIDIDrums](https://github.com/cwilso/MIDIDrums) ⭐ 360 | 🐛 7 | 🌐 JavaScript | 📅 2018-01-14 - MIDI version of Shiny Drum Machine
 * [completejavascript/drum-machine](https://github.com/completejavascript/drum-machine) ⭐ 23 | 🐛 0 | 🌐 JavaScript | 📅 2022-04-07 - simple react based MPD
 * [dburles/ssu16](https://github.com/dburles/ssu16) ⭐ 11 | 🐛 1 | 🌐 JavaScript | 📅 2019-06-22 - very slick Akai-like MPC, with step sequencing, sample import, much more
 * [dusanpopov/Drum-machine](https://github.com/dusanpopov/Drum-machine) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2021-02-03 - an AKAI-like MPC
@@ -224,15 +224,15 @@ Frontends and UIs to load & play your sounds.
 
 ### Guitar
 
-* [vitaliy-bobrov/js-rocks](https://github.com/vitaliy-bobrov/js-rocks) ⭐ 193 | 🐛 30 | 🌐 TypeScript | 📅 2024-02-21 - lots of nice electric guitar effects, amps, and cabinets
-* [1j01/guitar](https://github.com/1j01/guitar) ⭐ 131 | 🐛 20 | 🌐 JavaScript | 📅 2026-04-21 - drag over the strings to play
+* [vitaliy-bobrov/js-rocks](https://github.com/vitaliy-bobrov/js-rocks) ⭐ 195 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-25 - lots of nice electric guitar effects, amps, and cabinets
+* [1j01/guitar](https://github.com/1j01/guitar) ⭐ 134 | 🐛 20 | 🌐 JavaScript | 📅 2026-04-21 - drag over the strings to play
 * [ronkot/ks-guitar](https://github.com/ronkot/ks-guitar) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-11 - play chords with keyboard keys, and strum with up/down keys
 
 ### Piano
 
 * [WarpPrism/AutoPiano](https://github.com/WarpPrism/AutoPiano) ⚠️ Archived - feature-packed, large piano
-* [Wscats/piano](https://github.com/Wscats/piano) ⭐ 1,172 | 🐛 14 | 🌐 JavaScript | 📅 2026-03-31 - nice piano, decent sounds, can make it play for you
-* [qwerty-hancock](https://github.com/stuartmemo/qwerty-hancock) ⭐ 275 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-17 - simple JS piano component for larger projects, see [qwerty hancock](https://stuartmemo.com/qwerty-hancock/)
+* [Wscats/piano](https://github.com/Wscats/piano) ⭐ 1,172 | 🐛 13 | 🌐 JavaScript | 📅 2026-03-31 - nice piano, decent sounds, can make it play for you
+* [qwerty-hancock](https://github.com/stuartmemo/qwerty-hancock) ⭐ 275 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-08 - simple JS piano component for larger projects, see [qwerty hancock](https://stuartmemo.com/qwerty-hancock/)
 * [iBundin/Open-Web-Piano](https://github.com/iBundin/Open-Web-Piano) ⭐ 32 | 🐛 0 | 🌐 JavaScript | 📅 2017-04-13 - nice piano, user-friendly: supports choosing a MIDI device on load
 * [midi-with-node](https://github.com/Pomax/midi-with-node) ⭐ 31 | 🐛 0 | 🌐 JavaScript | 📅 2018-03-25 - a web-based GUI & NodeJS backend that can register as a MIDI device in your DAW
 * [tri-chromatic-keyboard](https://github.com/1j01/tri-chromatic-keyboard) ⭐ 15 | 🐛 0 | 🌐 JavaScript | 📅 2016-08-27 - nice, easy way to play piano for those who *can't* play piano (different key layout)
@@ -243,12 +243,12 @@ Frontends and UIs to load & play your sounds.
 
 Use (often) grid-based, stepped/looping sequencer UIs to generate beats, riffs, bass lines, loops, and so on.
 
-* [SpessaSynth](https://github.com/spessasus/SpessaSynth) ⭐ 438 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - MIDI player with tracker, loads of settings
-* [efflux-tracker](https://github.com/igorski/efflux-tracker) ⭐ 263 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-29 - browser based music tracker ([here](https://www.igorski.nl/application/efflux/)) driving a modular synth environment with MIDI support
+* [SpessaSynth](https://github.com/spessasus/SpessaSynth) ⭐ 449 | 🐛 10 | 🌐 TypeScript | 📅 2027-01-01 - MIDI player with tracker, loads of settings
+* [efflux-tracker](https://github.com/igorski/efflux-tracker) ⭐ 263 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-30 - browser based music tracker ([here](https://www.igorski.nl/application/efflux/)) driving a modular synth environment with MIDI support
 * [tinysynth](https://github.com/n1k0/tinysynth) ⚠️ Archived - a nice little sequencer, easy to use, nice UI, generates random tracks
-* [hatsumatsu/108](https://github.com/hatsumatsu/108) ⭐ 212 | 🐛 2 | 🌐 JavaScript | 📅 2018-02-28 - a slick, minimalist circular beat sequencer
+* [hatsumatsu/108](https://github.com/hatsumatsu/108) ⭐ 211 | 🐛 2 | 🌐 JavaScript | 📅 2018-02-28 - a slick, minimalist circular beat sequencer
 * [web-drum-sequencer](https://github.com/stufreen/web-drum-sequencer) ⭐ 174 | 🐛 27 | 🌐 JavaScript | 📅 2026-09-27 - A drum machine and sequencer built with the Web Audio API, React, and Redux
-* [nicolas-van/sonant-x-live](https://github.com/nicolas-van/sonant-x-live) ⭐ 104 | 🐛 9 | 🌐 JavaScript | 📅 2024-10-08 - piano keyboard, filters, synth, sequencer, uses [sonant-x](https://github.com/nicolas-van/sonant-x) ⭐ 250 | 🐛 2 | 🌐 JavaScript | 📅 2025-06-18
+* [nicolas-van/sonant-x-live](https://github.com/nicolas-van/sonant-x-live) ⭐ 104 | 🐛 9 | 🌐 JavaScript | 📅 2024-10-08 - piano keyboard, filters, synth, sequencer, uses [sonant-x](https://github.com/nicolas-van/sonant-x) ⭐ 253 | 🐛 2 | 🌐 JavaScript | 📅 2025-06-18
 * [da-beat-sequencer](https://github.com/juniorheptachords/da-beat-sequencer) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2017-04-05 - lightweight MIDI and audio sequencer
 * [andrefcasimiro/midikrew](https://github.com/andrefcasimiro/midikrew) ⭐ 1 | 🐛 6 | 🌐 JavaScript | 📅 2024-11-19 - full-fledged music sequencer, built with React
 * [drum-sequencer](https://github.com/bweave/drum-sequencer) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2018-01-02 - lightweight sequencer, simple UI
@@ -258,14 +258,14 @@ Use (often) grid-based, stepped/looping sequencer UIs to generate beats, riffs, 
 
 Generate and edit your own sounds, voices, and sound effects.
 
-* [stevengoldberg/juno106](https://github.com/stevengoldberg/juno106) ⭐ 529 | 🐛 7 | 🌐 JavaScript | 📅 2015-08-19 - a Roland Juno 106 synth
-* [hundredrabbits/Marabu](https://github.com/hundredrabbits/Marabu) ⭐ 494 | 🐛 6 | 🌐 JavaScript | 📅 2025-04-16 - powerful synth, with GUI
-* [webaudio-tinysynth](https://github.com/g200kg/webaudio-tinysynth) ⭐ 272 | 🐛 6 | 🌐 JavaScript | 📅 2022-12-20 - webaudio-tinysynth is a small synthesizer written in JavaScript with GM-like timbre map
-* [nicolas-van/sonant-x](https://github.com/nicolas-van/sonant-x) ⭐ 250 | 🐛 2 | 🌐 JavaScript | 📅 2025-06-18 - lightweight synth library
+* [stevengoldberg/juno106](https://github.com/stevengoldberg/juno106) ⭐ 530 | 🐛 7 | 🌐 JavaScript | 📅 2015-08-19 - a Roland Juno 106 synth
+* [hundredrabbits/Marabu](https://github.com/hundredrabbits/Marabu) ⭐ 495 | 🐛 6 | 🌐 JavaScript | 📅 2025-04-16 - powerful synth, with GUI
+* [webaudio-tinysynth](https://github.com/g200kg/webaudio-tinysynth) ⭐ 275 | 🐛 6 | 🌐 JavaScript | 📅 2022-12-20 - webaudio-tinysynth is a small synthesizer written in JavaScript with GM-like timbre map
+* [nicolas-van/sonant-x](https://github.com/nicolas-van/sonant-x) ⭐ 253 | 🐛 2 | 🌐 JavaScript | 📅 2025-06-18 - lightweight synth library
 * [errozero/poly-synth](https://github.com/errozero/poly-synth) ⭐ 53 | 🐛 0 | 🌐 JavaScript | 📅 2021-05-25 - fully-fledged synth, with GUI, presets, etc
 * [francoisgeorgy/BS2-Web](https://github.com/francoisgeorgy/BS2-Web) ⭐ 50 | 🐛 12 | 🌐 JavaScript | 📅 2025-01-21 - a very polished web interface for the BassStation II synth
 * [jssynth](https://github.com/jstrait/jssynth) ⭐ 39 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-12 - powerful synth and sequencer
-* [sf2synth.js](https://github.com/logue/sf2synth.js) ⭐ 36 | 🐛 6 | 🌐 TypeScript | 📅 2026-09-13 - a WebMidiLink based synthesizer with SoundFont support
+* [sf2synth.js](https://github.com/logue/sf2synth.js) ⭐ 36 | 🐛 1 | 🌐 TypeScript | 📅 2027-01-01 - a WebMidiLink based synthesizer with SoundFont support
 * [okaybenji/subpoly](https://github.com/okaybenji/subpoly) ⭐ 21 | 🐛 0 | 🌐 JavaScript | 📅 2016-12-10 - small multi-voice (polyphonic) synth, define sounds as JS objects
 * [okaybenji/submono](https://github.com/okaybenji/submono) ⭐ 12 | 🐛 2 | 🌐 JavaScript | 📅 2018-04-13 - small mono-voice (monophonic) synth, define sounds as JS objects
 * [ronkot/ks-guitar-synth](https://github.com/ronkot/ks-guitar-synth) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-11 - guitair synth, using [Karplus-Strong](http://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis) algorithm. See [ks-guitar](https://github.com/ronkot/ks-guitar) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-11 for UI.
@@ -279,7 +279,7 @@ Generate and edit your own sounds, voices, and sound effects.
 
 These are more complete - they have multiple instruments.
 
-* [midi-sounds-react](https://github.com/surikov/midi-sounds-react) ⭐ 131 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-23 - nice examples of using soundfonts, includes a simple music sequencer
+* [midi-sounds-react](https://github.com/surikov/midi-sounds-react) ⭐ 130 | 🐛 0 | 🌐 JavaScript | 📅 2018-04-23 - nice examples of using soundfonts, includes a simple music sequencer
 * [WebMIDICon](https://github.com/dtinth/WebMIDICon) ⭐ 98 | 🐛 19 | 🌐 TypeScript | 📅 2023-11-28 - nice collection of online instruments
 * [terrible-techno](https://terrible-techno.firebaseapp.com/) - nice UI
 
@@ -287,8 +287,8 @@ These are more complete - they have multiple instruments.
 
 A "DAW" is a digital audio workstation - an all-round music production app
 
-* [zrythm](https://github.com/zrythm/zrythm) ⭐ 3,228 | 🐛 1 | 🌐 C++ | 📅 2026-12-01 - requires isgn up. A highly automated and intuitive DAW
-* [gridsound](https://github.com/gridsound/daw) ⭐ 1,903 | 🐛 28 | 🌐 JavaScript | 📅 2026-10-31 - a lovely open source DAW, uses Web Audio API
+* [zrythm](https://github.com/zrythm/zrythm) ⭐ 3,263 | 🐛 5 | 🌐 C++ | 📅 2027-01-01 - requires isgn up. A highly automated and intuitive DAW
+* [gridsound](https://github.com/gridsound/daw) ⭐ 1,916 | 🐛 28 | 🌐 JavaScript | 📅 2026-12-07 - a lovely open source DAW, uses Web Audio API
 * [TReactor](https://github.com/kevin-chau/TReactr) ⭐ 35 | 🐛 18 | 🌐 JavaScript | 📅 2022-12-22 - a Traktor clone, written in React
 * [XinDaw](https://github.com/dotgreg/XinDaw) ⭐ 29 | 🐛 1 | 🌐 JavaScript | 📅 2026-04-02 - a multiscreen Web-based DAW designed for audio\&video live performances (Tone.js/React/Meteor)
 * [audionodes](https://audionodes.com/online/) - very user-friendly, node editor-based DAW (not open source)
@@ -299,21 +299,21 @@ A "DAW" is a digital audio workstation - an all-round music production app
 
 ### React components
 
-* [r-audio](https://github.com/bbc/r-audio) ⭐ 182 | 🐛 14 | 🌐 JavaScript | 📅 2026-12-01 - WebAudio API using JSX
+* [r-audio](https://github.com/bbc/r-audio) ⭐ 181 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-13 - WebAudio API using JSX
 * [TReactor](https://github.com/kevin-chau/TReactr) ⭐ 35 | 🐛 18 | 🌐 JavaScript | 📅 2022-12-22 - a Traktor clone, written in React
-* [kedromelon/mdlr](https://github.com/kedromelon/mdlr) ⭐ 8 | 🐛 8 | 🌐 JavaScript | 📅 2017-03-16 - like above, but more for sound generation (oscillators, tones, waveforms, synths)
+* [kedromelon/mdlr](https://github.com/kedromelon/mdlr) ⚠️ Archived - like above, but more for sound generation (oscillators, tones, waveforms, synths)
 * [react-midi-device-provider](https://github.com/halvves/react-midi-device-provider) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2021-09-02 - simple MIDI device/messages handler for React
 * [react-music](https://www.npmjs.com/package/react-music) - define sounds, effects, etc, using JSX
 * [midi-sounds-react](https://www.npmjs.com/package/midi-sounds-react) - 1500 instruments
 
 ### Visual waveform generators
 
-* [katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) ⭐ 10,491 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-02 - generate navigable waveforms
-* [bbc/peaks.js](https://github.com/bbc/peaks.js) ⭐ 3,413 | 🐛 73 | 🌐 JavaScript | 📅 2026-10-21 - UI component for interacting with waveforms
+* [katspaugh/wavesurfer.js](https://github.com/katspaugh/wavesurfer.js) ⭐ 10,528 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-27 - generate navigable waveforms
+* [bbc/peaks.js](https://github.com/bbc/peaks.js) ⭐ 3,417 | 🐛 91 | 🌐 JavaScript | 📅 2026-12-31 - UI component for interacting with waveforms
 * [WFPlayer](https://github.com/zhw2590582/WFPlayer) ⚠️ Archived - an audio waveform generator, nice features
 * [audio-oscilloscope](https://github.com/mathiasvr/audio-oscilloscope) ⭐ 96 | 🐛 9 | 🌐 JavaScript | 📅 2023-01-06 - waveform vizualiser for HTML5 Canvas
-* [waveplayer.js](https://github.com/michaeldzjap/waveplayer.js) ⭐ 83 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - mp3 player that produces wavforms
-* [chrisweb/waveform-visualizer](https://github.com/chrisweb/waveform-visualizer) ⭐ 35 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-30 - waveform generator
+* [waveplayer.js](https://github.com/michaeldzjap/waveplayer.js) ⭐ 83 | 🐛 0 | 🌐 TypeScript | 📅 2027-01-01 - mp3 player that produces wavforms
+* [chrisweb/waveform-visualizer](https://github.com/chrisweb/waveform-visualizer) ⭐ 35 | 🐛 9 | 🌐 TypeScript | 📅 2027-01-01 - waveform generator
 * [audio-to-svg-waveform](https://github.com/invokemedia/audio-to-svg-waveform) ⭐ 25 | 🐛 0 | 🌐 JavaScript | 📅 2017-12-01 - simple, generates SVGs, nothing else
 * [patidar-suresh/audio-waveform](https://github.com/patidar-suresh/audio-waveform) ⭐ 10 | 🐛 0 | 🌐 JavaScript | 📅 2020-10-23 - uses HTML5 Canvas and requestAnimationFrame
 
@@ -324,26 +324,26 @@ Also known as "graph editors".
 Link your sounds, effects, inputs & outputs together with a drag and drop interface:
 
 * [cwilso/WebAudio](https://github.com/cwilso/WebAudio) ⭐ 501 | 🐛 10 | 🌐 JavaScript | 📅 2020-05-07 - awesome, easy-to-use node editor, with [demo](https://webaudioplayground.appspot.com)
-* [g200kg/WebAudioDesigner](https://github.com/g200kg/WebAudioDesigner) ⭐ 161 | 🐛 3 | 🌐 JavaScript | 📅 2017-12-21 - nice node based sound designer [demo](https://g200kg.github.io/WebAudioDesigner/)
-* [dataflow-webaudio](https://github.com/forresto/dataflow-webaudio) ⭐ 56 | 🐛 1 | 🌐 JavaScript | 📅 2014-08-11 - Dataflow graph editor + Web Audio API - [demo](https://forresto.github.io/dataflow-webaudio/)
+* [g200kg/WebAudioDesigner](https://github.com/g200kg/WebAudioDesigner) ⭐ 160 | 🐛 3 | 🌐 JavaScript | 📅 2017-12-21 - nice node based sound designer [demo](https://g200kg.github.io/WebAudioDesigner/)
+* [dataflow-webaudio](https://github.com/forresto/dataflow-webaudio) ⭐ 55 | 🐛 1 | 🌐 JavaScript | 📅 2014-08-11 - Dataflow graph editor + Web Audio API - [demo](https://forresto.github.io/dataflow-webaudio/)
 * [tai2/webaudiocomposer](https://github.com/tai2/webaudiocomposer) ⭐ 21 | 🐛 0 | 🌐 JavaScript | 📅 2014-11-23 - audio node-editor with a patch-based UI, like Quartz composer
 
 ### Audio visualization
 
-* [preziotte/party-mode](https://github.com/preziotte/party-mode) ⭐ 809 | 🐛 5 | 🌐 JavaScript | 📅 2026-08-15 - a d3 based visualizer with lots of options
-* [kelvinau/circular-audio-wave](https://github.com/kelvinau/circular-audio-wave) ⭐ 283 | 🐛 14 | 🌐 JavaScript | 📅 2024-05-18 - circular audio waves powered by E-charts
+* [preziotte/party-mode](https://github.com/preziotte/party-mode) ⭐ 812 | 🐛 5 | 🌐 JavaScript | 📅 2026-08-15 - a d3 based visualizer with lots of options
+* [kelvinau/circular-audio-wave](https://github.com/kelvinau/circular-audio-wave) ⭐ 282 | 🐛 14 | 🌐 JavaScript | 📅 2024-05-18 - circular audio waves powered by E-charts
 * [margox/vudio.js](https://github.com/margox/vudio.js) ⭐ 255 | 🐛 4 | 🌐 JavaScript | 📅 2024-03-06 - very nice bouncing bars, can place or align at top, bottom, left, right, or center
 * [pts.js](https://ptsjs.org/) - a powerful creative coding and visualization library
 
 ### Other UI
 
-* [paulrosen/abcjs](https://github.com/paulrosen/abcjs) ⭐ 2,381 | 🐛 269 | 🌐 HTML | 📅 2026-11-18 - for rendering music notation
-* [nexus-js/ui](https://github.com/nexus-js/ui) ⭐ 872 | 🐛 45 | 🌐 JavaScript | 📅 2025-07-03 - very nice UI toolkit for web-based MIDI instrument [UI components](https://nexus-js.github.io/ui/) (used by nofft, above)
-* [g200kg/webaudio-controls](https://github.com/g200kg/webaudio-controls) ⭐ 375 | 🐛 20 | 🌐 JavaScript | 📅 2025-10-04 - web components aimed at VST instruments, DAWs, etc
+* [paulrosen/abcjs](https://github.com/paulrosen/abcjs) ⭐ 2,386 | 🐛 280 | 🌐 HTML | 📅 2026-12-14 - for rendering music notation
+* [nexus-js/ui](https://github.com/nexus-js/ui) ⭐ 873 | 🐛 45 | 🌐 JavaScript | 📅 2025-07-03 - very nice UI toolkit for web-based MIDI instrument [UI components](https://nexus-js.github.io/ui/) (used by nofft, above)
+* [g200kg/webaudio-controls](https://github.com/g200kg/webaudio-controls) ⭐ 377 | 🐛 20 | 🌐 JavaScript | 📅 2025-10-04 - web components aimed at VST instruments, DAWs, etc
 * [ISNIT0/webaudio-generator](https://github.com/ISNIT0/webaudio-generator) ⭐ 62 | 🐛 8 | 🌐 TypeScript | 📅 2022-12-08 - a UI for generating Web Audio API code
 * [g200kg/input-knobs](https://github.com/g200kg/input-knobs) ⭐ 59 | 🐛 2 | 🌐 HTML | 📅 2021-10-31 - turns `<input>` tags into sliders, knobs, etc
 * [williamfields/nofft.js](https://github.com/williamfields/nofft.js) ⭐ 15 | 🐛 0 | 🌐 JavaScript | 📅 2017-09-04 - Javascript library for creating MIDI-responsive visuals
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._

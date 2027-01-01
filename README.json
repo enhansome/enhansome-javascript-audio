@@ -21,7 +21,7 @@
                 "open_issues": 4,
                 "owner": "joshwcomeau",
                 "repo": "waveforms",
-                "stars": 1482,
+                "stars": 1485,
                 "topics": [
                   "animation",
                   "canvas",
@@ -59,10 +59,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2025-11-23T23:49:01Z",
-            "open_issues": 419,
+            "open_issues": 427,
             "owner": "goldfire",
             "repo": "howler.js",
-            "stars": 25480,
+            "stars": 25540,
             "topics": [
               "audio",
               "audio-library",
@@ -92,7 +92,7 @@
             "open_issues": 17,
             "owner": "kittykatattack",
             "repo": "sound.js",
-            "stars": 317,
+            "stars": 316,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:32.671Z"
@@ -284,7 +284,7 @@
                 "open_issues": 5,
                 "owner": "gleitz",
                 "repo": "midi-js-soundfonts",
-                "stars": 797,
+                "stars": 799,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -301,7 +301,7 @@
             "open_issues": 141,
             "owner": "mudcube",
             "repo": "MIDI.js",
-            "stars": 3926,
+            "stars": 3928,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:32.671Z"
@@ -319,7 +319,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-06-16T13:18:03Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "grimmdude",
             "repo": "MidiWriterJS",
             "stars": 610,
@@ -348,10 +348,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-02-01T00:51:16Z",
-            "open_issues": 19,
+            "open_issues": 20,
             "owner": "jazz-soft",
             "repo": "JZZ",
-            "stars": 597,
+            "stars": 599,
             "topics": [
               "audio",
               "javascript",
@@ -388,7 +388,7 @@
             "open_issues": 8,
             "owner": "grimmdude",
             "repo": "MidiPlayerJS",
-            "stars": 399,
+            "stars": 402,
             "topics": [
               "audio",
               "es6",
@@ -415,7 +415,7 @@
             "open_issues": 13,
             "owner": "colxi",
             "repo": "midi-parser-js",
-            "stars": 247,
+            "stars": 248,
             "topics": [
               "javascript",
               "midi",
@@ -464,7 +464,7 @@
             "open_issues": 4,
             "owner": "dinchak",
             "repo": "node-easymidi",
-            "stars": 196,
+            "stars": 197,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:32.671Z"
@@ -581,11 +581,11 @@
             "id": 44274144,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T08:17:26Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-31T15:29:04Z",
+            "open_issues": 7,
             "owner": "djipco",
             "repo": "webmidi",
-            "stars": 1723,
+            "stars": 1725,
             "topics": [
               "browser",
               "jazz-plugin",
@@ -664,7 +664,7 @@
             "id": 55096212,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-09-14T08:03:53Z",
+            "last_commit": "2026-12-13T22:35:56Z",
             "open_issues": 0,
             "owner": "andrejhronco",
             "repo": "midi-ports",
@@ -730,7 +730,7 @@
             "open_issues": 25,
             "owner": "GoogleChrome",
             "repo": "audion",
-            "stars": 395,
+            "stars": 396,
             "topics": [
               "chrome-extension",
               "developer-tools",
@@ -909,7 +909,7 @@
                 "open_issues": 3,
                 "owner": "surikov",
                 "repo": "webaudiofont",
-                "stars": 990,
+                "stars": 994,
                 "topics": [
                   "audio",
                   "audiocontext",
@@ -950,7 +950,7 @@
                 "open_issues": 5,
                 "owner": "gleitz",
                 "repo": "midi-js-soundfonts",
-                "stars": 797,
+                "stars": 799,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -997,7 +997,7 @@
                 "open_issues": 0,
                 "owner": "colinbdclark",
                 "repo": "sf2-parser",
-                "stars": 58,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -1018,7 +1018,7 @@
                 "open_issues": 3,
                 "owner": "PatrickWolleb",
                 "repo": "SoundFontJS",
-                "stars": 39,
+                "stars": 40,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -1214,11 +1214,11 @@
             "id": 17618901,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T07:10:52Z",
-            "open_issues": 55,
+            "last_commit": "2026-12-31T16:23:00Z",
+            "open_issues": 52,
             "owner": "Tonejs",
             "repo": "Tone.js",
-            "stars": 15010,
+            "stars": 15241,
             "topics": [
               "javascript",
               "music",
@@ -1247,7 +1247,7 @@
             "open_issues": 25,
             "owner": "saebekassebil",
             "repo": "teoria",
-            "stars": 1377,
+            "stars": 1378,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:32.671Z"
@@ -1268,7 +1268,7 @@
             "open_issues": 3,
             "owner": "stewdio",
             "repo": "beep.js",
-            "stars": 1371,
+            "stars": 1372,
             "topics": [
               "audio",
               "beep",
@@ -1319,7 +1319,7 @@
             "open_issues": 7,
             "owner": "nbrosowsky",
             "repo": "tonejs-instruments",
-            "stars": 555,
+            "stars": 562,
             "topics": [
               "audio",
               "instruments",
@@ -1344,11 +1344,11 @@
             "id": 34694161,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-09-16T16:21:16Z",
+            "last_commit": "2026-12-31T13:42:32Z",
             "open_issues": 1,
             "owner": "stevekinney",
             "repo": "octavian",
-            "stars": 183,
+            "stars": 184,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:32.671Z"
@@ -1467,7 +1467,7 @@
             "open_issues": 0,
             "owner": "1j01",
             "repo": "midiflip",
-            "stars": 43,
+            "stars": 44,
             "topics": [
               "experiment",
               "experimental",
@@ -1524,7 +1524,7 @@
                 "open_issues": 0,
                 "owner": "scijs",
                 "repo": "periodic-function",
-                "stars": 58,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -1669,7 +1669,7 @@
                 "open_issues": 9,
                 "owner": "sebpiq",
                 "repo": "WebPd",
-                "stars": 1009,
+                "stars": 1010,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -1703,7 +1703,7 @@
                 "open_issues": 3,
                 "owner": "rserota",
                 "repo": "wad",
-                "stars": 1985,
+                "stars": 1986,
                 "topics": [
                   "audio",
                   "daw",
@@ -1757,7 +1757,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2025-07-09T10:54:49Z",
-                "open_issues": 78,
+                "open_issues": 79,
                 "owner": "alemangui",
                 "repo": "pizzicato",
                 "stars": 1709,
@@ -1810,11 +1810,11 @@
                 "id": 8150190,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-02T08:33:32Z",
-                "open_issues": 142,
+                "last_commit": "2027-01-01T20:58:17Z",
+                "open_issues": 95,
                 "owner": "naomiaro",
                 "repo": "waveform-playlist",
-                "stars": 1700,
+                "stars": 1714,
                 "topics": [
                   "annotations",
                   "audio",
@@ -1928,7 +1928,7 @@
                 "open_issues": 0,
                 "owner": "carlosrafaelgn",
                 "repo": "GraphicalFilterEditor",
-                "stars": 50,
+                "stars": 49,
                 "topics": [
                   "fft",
                   "filter",
@@ -2005,7 +2005,7 @@
                 "open_issues": 15,
                 "owner": "cwilso",
                 "repo": "Vocoder",
-                "stars": 363,
+                "stars": 365,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -2039,7 +2039,7 @@
                 "open_issues": 7,
                 "owner": "cwilso",
                 "repo": "MIDIDrums",
-                "stars": 359,
+                "stars": 360,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -2222,11 +2222,11 @@
                 "id": 183379406,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2024-02-21T02:46:47Z",
-                "open_issues": 30,
+                "last_commit": "2026-12-25T18:49:47Z",
+                "open_issues": 15,
                 "owner": "vitaliy-bobrov",
                 "repo": "js-rocks",
-                "stars": 193,
+                "stars": 195,
                 "topics": [
                   "angular",
                   "daw",
@@ -2254,7 +2254,7 @@
                 "open_issues": 20,
                 "owner": "1j01",
                 "repo": "guitar",
-                "stars": 131,
+                "stars": 134,
                 "topics": [
                   "app",
                   "editor",
@@ -2330,7 +2330,7 @@
                 "open_issues": 44,
                 "owner": "AutoPiano",
                 "repo": "AutoPiano",
-                "stars": 6031,
+                "stars": 6037,
                 "topics": [
                   "anti-996",
                   "audio-player",
@@ -2356,7 +2356,7 @@
                 "language": "JavaScript",
                 "license": null,
                 "last_commit": "2026-03-31T23:32:11Z",
-                "open_issues": 14,
+                "open_issues": 13,
                 "owner": "Wscats",
                 "repo": "piano",
                 "stars": 1172,
@@ -2388,8 +2388,8 @@
                 "id": 4966271,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-10-17T10:57:45Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-08T07:40:17Z",
+                "open_issues": 3,
                 "owner": "stuartmemo",
                 "repo": "qwerty-hancock",
                 "stars": 275,
@@ -2568,11 +2568,11 @@
                 "id": 643635315,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T01:18:29Z",
-                "open_issues": 4,
+                "last_commit": "2027-01-01T20:02:47Z",
+                "open_issues": 10,
                 "owner": "spessasus",
                 "repo": "SpessaSynth",
-                "stars": 438,
+                "stars": 449,
                 "topics": [
                   "dls",
                   "midi",
@@ -2610,8 +2610,8 @@
                 "id": 55540129,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-10-29T19:30:33Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-30T09:41:49Z",
+                "open_issues": 10,
                 "owner": "igorski",
                 "repo": "efflux-tracker",
                 "stars": 263,
@@ -2649,7 +2649,7 @@
                 "open_issues": 9,
                 "owner": "n1k0",
                 "repo": "tinysynth",
-                "stars": 252,
+                "stars": 254,
                 "topics": [
                   "demo",
                   "music",
@@ -2677,7 +2677,7 @@
                 "open_issues": 2,
                 "owner": "hatsumatsu",
                 "repo": "108",
-                "stars": 212,
+                "stars": 211,
                 "topics": [
                   "beatbox",
                   "instrument",
@@ -2881,7 +2881,7 @@
                 "open_issues": 7,
                 "owner": "stevengoldberg",
                 "repo": "juno106",
-                "stars": 529,
+                "stars": 530,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -2902,7 +2902,7 @@
                 "open_issues": 6,
                 "owner": "hundredrabbits",
                 "repo": "Marabu",
-                "stars": 494,
+                "stars": 495,
                 "topics": [
                   "chiptune",
                   "music",
@@ -2928,7 +2928,7 @@
                 "open_issues": 6,
                 "owner": "g200kg",
                 "repo": "webaudio-tinysynth",
-                "stars": 272,
+                "stars": 275,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -2949,7 +2949,7 @@
                 "open_issues": 2,
                 "owner": "nicolas-van",
                 "repo": "sonant-x",
-                "stars": 250,
+                "stars": 253,
                 "topics": [
                   "audio",
                   "javascript",
@@ -3051,13 +3051,13 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "JavaScriptで書かれたSoundFontによるMIDI音源。GM Level2およびXG Lite相当の音源に対応。※Developブランチが実際動いているプログラムです。",
-                "homepage": "https://logue.dev/sf2synth.js/",
+                "description": "JavaScriptで書かれたSoundFontによるMIDI音源。GM Level2およびXG Lite相当の音源に対応。",
+                "homepage": "http://logue.dev/sf2synth.js/",
                 "id": 13611293,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-09-13T12:36:32Z",
-                "open_issues": 6,
+                "last_commit": "2027-01-01T11:25:54Z",
+                "open_issues": 1,
                 "owner": "logue",
                 "repo": "sf2synth.js",
                 "stars": 36,
@@ -3291,7 +3291,7 @@
                 "open_issues": 0,
                 "owner": "surikov",
                 "repo": "midi-sounds-react",
-                "stars": 131,
+                "stars": 130,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -3352,11 +3352,11 @@
             "id": 196362588,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T15:42:40Z",
-            "open_issues": 1,
+            "last_commit": "2027-01-01T17:55:04Z",
+            "open_issues": 5,
             "owner": "zrythm",
             "repo": "zrythm",
-            "stars": 3228,
+            "stars": 3263,
             "topics": [
               "audio",
               "computer-music",
@@ -3381,16 +3381,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "GridSound (2.60.0) is a work-in-progress free browser-based digital audio workstation following the Web Audio API 🎛🎹🎵✨ -- If you can, please sponsor us a little on our Patreon ❤️",
+            "description": "GridSound (3.61.1) is a work-in-progress free browser-based digital audio workstation following the Web Audio API 🎛🎹🎵✨ -- If you can, please sponsor us a little on our Patreon ❤️",
             "homepage": "https://gridsound.com",
             "id": 55375779,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-10-31T19:44:21Z",
+            "last_commit": "2026-12-07T18:39:36Z",
             "open_issues": 28,
             "owner": "gridsound",
             "repo": "daw",
-            "stars": 1903,
+            "stars": 1916,
             "topics": [
               "audio",
               "daw",
@@ -3485,11 +3485,11 @@
                 "id": 129927133,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T04:43:29Z",
-                "open_issues": 14,
+                "last_commit": "2026-12-13T06:11:56Z",
+                "open_issues": 16,
                 "owner": "bbc",
                 "repo": "r-audio",
-                "stars": 182,
+                "stars": 181,
                 "topics": [
                   "audio-processing",
                   "react",
@@ -3532,7 +3532,7 @@
               "description": "like above, but more for sound generation (oscillators, tones, waveforms, synths)",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "🎛  component library for building synthesizer systems",
                 "homepage": "https://www.npmjs.com/package/mdlr",
                 "id": 83167976,
@@ -3598,11 +3598,11 @@
                 "id": 3618686,
                 "language": "TypeScript",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-02T08:46:19Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-27T12:19:16Z",
+                "open_issues": 40,
                 "owner": "katspaugh",
                 "repo": "wavesurfer.js",
-                "stars": 10491,
+                "stars": 10528,
                 "topics": [
                   "audio",
                   "javascript",
@@ -3626,11 +3626,11 @@
                 "id": 13561166,
                 "language": "JavaScript",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-10-21T02:05:31Z",
-                "open_issues": 73,
+                "last_commit": "2026-12-31T10:28:03Z",
+                "open_issues": 91,
                 "owner": "bbc",
                 "repo": "peaks.js",
-                "stars": 3413,
+                "stars": 3417,
                 "topics": [
                   "audio",
                   "javascript"
@@ -3703,7 +3703,7 @@
                 "id": 34217626,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-19T17:16:55Z",
+                "last_commit": "2027-01-01T08:17:30Z",
                 "open_issues": 0,
                 "owner": "michaeldzjap",
                 "repo": "waveplayer",
@@ -3731,13 +3731,13 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "An opensource javascript (typescript) waveform visualizer that renders a waveform onto a 2d canvas HTML element, customizable size, colors and much more, as well as optional animated progress visualization",
-                "homepage": "https://chris.lu/myprojects",
+                "description": "An opensource javascript (typescript) waveform visualizer that renders a waveform onto a 2d canvas HTML element, customizable size, colors and much more, as well as optional animated progress visualization. Demo: https://chrisweb.github.io/waveform-visualizer/",
+                "homepage": "https://chris.lu/web_development",
                 "id": 23515529,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-06-30T16:47:53Z",
-                "open_issues": 1,
+                "last_commit": "2027-01-01T20:57:43Z",
+                "open_issues": 9,
                 "owner": "chrisweb",
                 "repo": "waveform-visualizer",
                 "stars": 35,
@@ -3857,7 +3857,7 @@
                 "open_issues": 3,
                 "owner": "g200kg",
                 "repo": "WebAudioDesigner",
-                "stars": 161,
+                "stars": 160,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -3878,7 +3878,7 @@
                 "open_issues": 1,
                 "owner": "forresto",
                 "repo": "dataflow-webaudio",
-                "stars": 56,
+                "stars": 55,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -3927,7 +3927,7 @@
                 "open_issues": 5,
                 "owner": "preziotte",
                 "repo": "party-mode",
-                "stars": 809,
+                "stars": 812,
                 "topics": [
                   "art",
                   "audio",
@@ -3964,7 +3964,7 @@
                 "open_issues": 14,
                 "owner": "kelvinau",
                 "repo": "circular-audio-wave",
-                "stars": 283,
+                "stars": 282,
                 "topics": [
                   "audio-reactive",
                   "canvas",
@@ -4023,11 +4023,11 @@
                 "id": 15205201,
                 "language": "HTML",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-18T17:31:58Z",
-                "open_issues": 269,
+                "last_commit": "2026-12-14T22:53:46Z",
+                "open_issues": 280,
                 "owner": "paulrosen",
                 "repo": "abcjs",
-                "stars": 2381,
+                "stars": 2386,
                 "topics": [
                   "abc-notation",
                   "abcjs",
@@ -4057,7 +4057,7 @@
                 "open_issues": 45,
                 "owner": "nexus-js",
                 "repo": "ui",
-                "stars": 872,
+                "stars": 873,
                 "topics": [
                   "computer-music",
                   "electroacoustic-music",
@@ -4085,7 +4085,7 @@
                 "open_issues": 20,
                 "owner": "g200kg",
                 "repo": "webaudio-controls",
-                "stars": 375,
+                "stars": 377,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:32.671Z"
@@ -4168,7 +4168,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:59:51.898Z",
+    "last_updated": "2027-01-01T21:01:39.544Z",
     "original_repository_info": {
       "archived": false,
       "description": "JavaScript tools, libraries and components for creating/managing audio, sounds and music",
@@ -4177,7 +4177,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-18T18:39:27Z",
-      "open_issues": 3,
+      "open_issues": 18,
       "owner": "sc0ttj",
       "repo": "awesome-javascript-audio",
       "stars": 54,
